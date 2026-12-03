@@ -46,6 +46,8 @@ button,input,select,textarea{font:inherit}
 .util-inner a{color:#fff;font-weight:700;text-decoration:none}
 .util-inner a:hover{color:var(--gold-2);text-decoration:underline}
 .util-links{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.ig-links{white-space:normal}
+.ig-links a{margin:0 2px}
 
 .site-header{position:sticky;top:0;z-index:50;background:rgba(20,9,13,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
 .site-header.scrolled{border-color:rgba(212,175,55,.28);box-shadow:0 8px 24px -16px rgba(0,0,0,.7)}
