@@ -27,7 +27,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+Telugu:wght@500;600&amp;display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="images/hero-mandap-1200.webp" imagesrcset="images/hero-mandap-480.webp 480w, images/hero-mandap-800.webp 800w, images/hero-mandap-1200.webp 1200w, images/hero-mandap-1600.webp 1600w" imagesizes="100vw">
+  <link rel="preload" as="image" media="(min-width: 641px)" href="images/hero-mandap-1200.webp" imagesrcset="images/hero-mandap-480.webp 480w, images/hero-mandap-800.webp 800w, images/hero-mandap-1200.webp 1200w, images/hero-mandap-1600.webp 1600w" imagesizes="100vw">
+  <link rel="preload" as="image" media="(max-width: 640px)" href="images/hero-portrait-800.webp" imagesrcset="images/hero-portrait-480.webp 480w, images/hero-portrait-800.webp 800w" imagesizes="100vw">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -120,13 +121,16 @@
   <main id="main">
     <section class="hero">
       <div class="hero-media" aria-hidden="true">
-        <img
-          src="images/hero-mandap-1200.webp"
-          srcset="images/hero-mandap-480.webp 480w, images/hero-mandap-800.webp 800w, images/hero-mandap-1200.webp 1200w, images/hero-mandap-1600.webp 1600w"
-          sizes="100vw"
-          width="1600" height="1068"
-          alt=""
-          fetchpriority="high">
+        <picture>
+          <source media="(max-width: 640px)" srcset="images/hero-portrait-480.webp 480w, images/hero-portrait-800.webp 800w" sizes="100vw">
+          <img
+            src="images/hero-mandap-1200.webp"
+            srcset="images/hero-mandap-480.webp 480w, images/hero-mandap-800.webp 800w, images/hero-mandap-1200.webp 1200w, images/hero-mandap-1600.webp 1600w"
+            sizes="100vw"
+            width="1600" height="1068"
+            alt=""
+            fetchpriority="high">
+        </picture>
       </div>
       <div class="wrap hero-copy">
         <p class="hero-badge">Celebrating 17 Years <i>·</i> 4K Ultra HD</p>
@@ -167,142 +171,62 @@
           <button class="filter" type="button" data-filter="studio" role="tab" aria-selected="false">Studio &amp; Gifts</button>
         </div>
         <div class="gallery" id="gallery">
-          <figure class="g-item wide" data-cat="weddings">
-            <img
-              src="images/hero-mandap-800.webp"
-              srcset="images/hero-mandap-480.webp 480w, images/hero-mandap-800.webp 800w, images/hero-mandap-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="534"
-              alt="Representative stock photograph of a couple under a decorated wedding mandap"
-              loading="eager">
+          <figure class="g-item" data-cat="weddings">
+            <img src="images/wedding-couple-800.webp" srcset="images/wedding-couple-480.webp 480w, images/wedding-couple-800.webp 800w, images/wedding-couple-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="1200" alt="Stock photo: a couple in traditional Indian wedding attire under golden lights" loading="eager" decoding="async">
           </figure>
-          <figure class="g-item tall" data-cat="weddings">
-            <img
-              src="images/wedding-couple-800.webp"
-              srcset="images/wedding-couple-480.webp 480w, images/wedding-couple-800.webp 800w, images/wedding-couple-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="1200"
-              alt="Representative stock photograph of a couple in traditional Indian wedding attire"
-              loading="eager">
+          <figure class="g-item" data-cat="weddings">
+            <img src="images/g-mandap-night-800.webp" srcset="images/g-mandap-night-480.webp 480w, images/g-mandap-night-800.webp 800w, images/g-mandap-night-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="534" alt="Stock photo: a bride and groom under a decorated mandap at night" loading="eager" decoding="async">
           </figure>
-          <figure class="g-item tall" data-cat="weddings">
-            <img
-              src="images/wedding-bride-dark-800.webp"
-              srcset="images/wedding-bride-dark-480.webp 480w, images/wedding-bride-dark-800.webp 800w, images/wedding-bride-dark-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="1200"
-              alt="Representative stock photograph of a bride in traditional jewellery and a veil"
-              loading="eager">
+          <figure class="g-item" data-cat="weddings">
+            <img src="images/g-couple-portrait-800.webp" srcset="images/g-couple-portrait-480.webp 480w, images/g-couple-portrait-800.webp 800w, images/g-couple-portrait-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="1203" alt="Stock photo: a couple in wedding finery posing together" loading="eager" decoding="async">
           </figure>
-          <figure class="g-item tall" data-cat="weddings">
-            <img
-              src="images/wedding-bride-lehenga-800.webp"
-              srcset="images/wedding-bride-lehenga-480.webp 480w, images/wedding-bride-lehenga-800.webp 800w, images/wedding-bride-lehenga-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="1364"
-              alt="Representative stock photograph of a bride standing in a red embroidered lehenga"
-              loading="eager">
+          <figure class="g-item" data-cat="weddings">
+            <img src="images/wedding-bride-lehenga-800.webp" srcset="images/wedding-bride-lehenga-480.webp 480w, images/wedding-bride-lehenga-800.webp 800w, images/wedding-bride-lehenga-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="1364" alt="Stock photo: a bride in a red embroidered lehenga" loading="eager" decoding="async">
           </figure>
-          <figure class="g-item tall" data-cat="weddings">
-            <img
-              src="images/wedding-bride-seated-800.webp"
-              srcset="images/wedding-bride-seated-480.webp 480w, images/wedding-bride-seated-800.webp 800w, images/wedding-bride-seated-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="1202"
-              alt="Representative stock photograph of a bride seated in ceremonial attire"
-              loading="eager">
+          <figure class="g-item" data-cat="pre">
+            <img src="images/g-prewed-romantic-800.webp" srcset="images/g-prewed-romantic-480.webp 480w, images/g-prewed-romantic-800.webp 800w, images/g-prewed-romantic-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="1000" alt="Stock photo: a couple sharing a quiet moment during a pre-wedding shoot" loading="lazy" decoding="async">
           </figure>
-          <figure class="g-item wide" data-cat="pre">
-            <img
-              src="images/pre-garland-800.webp"
-              srcset="images/pre-garland-480.webp 480w, images/pre-garland-800.webp 800w, images/pre-garland-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="533"
-              alt="Representative stock photograph of a couple exchanging a garland at a pre-wedding celebration"
-              loading="eager">
+          <figure class="g-item" data-cat="pre">
+            <img src="images/g-prewed-golden-800.webp" srcset="images/g-prewed-golden-480.webp 480w, images/g-prewed-golden-800.webp 800w, images/g-prewed-golden-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="1068" alt="Stock photo: a couple walking hand in hand at golden hour" loading="lazy" decoding="async">
           </figure>
-          <figure class="g-item tall" data-cat="pre">
-            <img
-              src="images/pre-outdoor-800.webp"
-              srcset="images/pre-outdoor-480.webp 480w, images/pre-outdoor-800.webp 800w, images/pre-outdoor-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="1200"
-              alt="Representative stock photograph of a couple in traditional attire during an outdoor pre-wedding ceremony"
-              loading="eager">
+          <figure class="g-item" data-cat="pre">
+            <img src="images/g-prewed-river-800.webp" srcset="images/g-prewed-river-480.webp 480w, images/g-prewed-river-800.webp 800w, images/g-prewed-river-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="534" alt="Stock photo: a couple posing by a river for a pre-wedding shoot" loading="lazy" decoding="async">
           </figure>
-          <figure class="g-item" data-cat="pre studio">
-            <img
-              src="images/studio-saree-800.webp"
-              srcset="images/studio-saree-480.webp 480w, images/studio-saree-800.webp 800w, images/studio-saree-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="576"
-              alt="Representative stock photograph of a woman in a gold and ivory saree"
-              loading="eager">
+          <figure class="g-item" data-cat="pre">
+            <img src="images/pre-garland-800.webp" srcset="images/pre-garland-480.webp 480w, images/pre-garland-800.webp 800w, images/pre-garland-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="533" alt="Stock photo: a couple exchanging garlands at a pre-wedding celebration" loading="lazy" decoding="async">
           </figure>
-          <figure class="g-item wide" data-cat="events weddings">
-            <img
-              src="images/event-petals-800.webp"
-              srcset="images/event-petals-480.webp 480w, images/event-petals-800.webp 800w, images/event-petals-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="533"
-              alt="Representative stock photograph of a smiling couple during a floral wedding celebration"
-              loading="eager">
-          </figure>
-          <figure class="g-item wide" data-cat="events pre">
-            <img
-              src="images/event-haldi-800.webp"
-              srcset="images/event-haldi-480.webp 480w, images/event-haldi-800.webp 800w, images/event-haldi-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="533"
-              alt="Representative stock photograph of a haldi ceremony with women in yellow sarees"
-              loading="eager">
+          <figure class="g-item" data-cat="events weddings">
+            <img src="images/event-petals-800.webp" srcset="images/event-petals-480.webp 480w, images/event-petals-800.webp 800w, images/event-petals-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="533" alt="Stock photo: a smiling couple during a floral wedding celebration" loading="lazy" decoding="async">
           </figure>
           <figure class="g-item" data-cat="events">
-            <img
-              src="images/event-mehndi-800.webp"
-              srcset="images/event-mehndi-480.webp 480w, images/event-mehndi-800.webp 800w, images/event-mehndi-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="533"
-              alt="Representative stock photograph of mehndi being applied to a bride’s hands"
-              loading="eager">
+            <img src="images/event-haldi-800.webp" srcset="images/event-haldi-480.webp 480w, images/event-haldi-800.webp 800w, images/event-haldi-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="532" alt="Stock photo: a bride during a haldi ceremony" loading="lazy" decoding="async">
           </figure>
           <figure class="g-item" data-cat="events">
-            <img
-              src="images/event-rings-800.webp"
-              srcset="images/event-rings-480.webp 480w, images/event-rings-800.webp 800w, images/event-rings-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="533"
-              alt="Representative stock photograph of mehndi-adorned hands holding wedding rings"
-              loading="eager">
+            <img src="images/g-haldi-crowd-800.webp" srcset="images/g-haldi-crowd-480.webp 480w, images/g-haldi-crowd-800.webp 800w, images/g-haldi-crowd-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="533" alt="Stock photo: family and friends celebrating at a haldi ceremony" loading="lazy" decoding="async">
           </figure>
-          <figure class="g-item tall" data-cat="studio">
-            <img
-              src="images/gifts-wall-800.webp"
-              srcset="images/gifts-wall-480.webp 480w, images/gifts-wall-800.webp 800w, images/gifts-wall-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="1200"
-              alt="Representative stock photograph of a wall of framed pictures"
-              loading="eager">
+          <figure class="g-item" data-cat="events weddings">
+            <img src="images/g-sangeeth-dance-800.webp" srcset="images/g-sangeeth-dance-480.webp 480w, images/g-sangeeth-dance-800.webp 800w, images/g-sangeeth-dance-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="534" alt="Stock photo: a couple dancing at a sangeeth under lights" loading="lazy" decoding="async">
           </figure>
-          <figure class="g-item tall" data-cat="studio">
-            <img
-              src="images/gifts-frame-800.webp"
-              srcset="images/gifts-frame-480.webp 480w, images/gifts-frame-800.webp 800w, images/gifts-frame-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="1200"
-              alt="Representative stock photograph of a simple picture frame on a shelf"
-              loading="eager">
+          <figure class="g-item" data-cat="events">
+            <img src="images/event-rings-800.webp" srcset="images/event-rings-480.webp 480w, images/event-rings-800.webp 800w, images/event-rings-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="533" alt="Stock photo: mehndi-adorned hands holding wedding rings" loading="lazy" decoding="async">
           </figure>
           <figure class="g-item" data-cat="studio">
-            <img
-              src="images/studio-camera-800.webp"
-              srcset="images/studio-camera-480.webp 480w, images/studio-camera-800.webp 800w, images/studio-camera-1200.webp 1200w"
-              sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
-              width="800" height="600"
-              alt="Representative stock photograph of a camera in studio lighting"
-              loading="eager">
+            <img src="images/g-videographer-800.webp" srcset="images/g-videographer-480.webp 480w, images/g-videographer-800.webp 800w, images/g-videographer-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="1199" alt="Stock photo: a videographer filming an event with a handheld gimbal" loading="lazy" decoding="async">
+          </figure>
+          <figure class="g-item" data-cat="studio">
+            <img src="images/g-drone-800.webp" srcset="images/g-drone-480.webp 480w, images/g-drone-800.webp 800w, images/g-drone-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="534" alt="Stock photo: a camera drone in flight" loading="lazy" decoding="async">
+          </figure>
+          <figure class="g-item" data-cat="studio">
+            <img src="images/g-photographer-800.webp" srcset="images/g-photographer-480.webp 480w, images/g-photographer-800.webp 800w, images/g-photographer-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="534" alt="Stock photo: a photographer shooting an event with a flash-mounted camera" loading="lazy" decoding="async">
+          </figure>
+          <figure class="g-item" data-cat="studio">
+            <img src="images/g-led-stage-800.webp" srcset="images/g-led-stage-480.webp 480w, images/g-led-stage-800.webp 800w, images/g-led-stage-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="533" alt="Stock photo: a stage lit with large LED screens and coloured lights" loading="lazy" decoding="async">
+          </figure>
+          <figure class="g-item" data-cat="studio">
+            <img src="images/gifts-wall-800.webp" srcset="images/gifts-wall-480.webp 480w, images/gifts-wall-800.webp 800w, images/gifts-wall-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 1020px) 50vw, 360px" width="800" height="1200" alt="Stock photo: a wall of framed pictures" loading="lazy" decoding="async">
           </figure>
         </div>
+        <button class="btn btn-ghost more-btn" type="button" id="galleryMore" hidden>View more photos</button>
       </div>
     </section>
 
@@ -311,7 +235,7 @@
         <div class="section-head reveal">
           <p class="eyebrow">Services</p>
           <h2>Photography, films and studio services.</h2>
-          <p class="muted">Ten services come from the studio’s visiting card and flyer. Birthday, cradle ceremony and baby shower coverage have been added at the studio’s request. Fees are not published online, so every package is a custom quote.</p>
+          <p class="muted">From wedding films and pre-wedding shoots to albums, drone, LED walls and family celebrations. Every package is a custom quote, so tell us about your event and we will get back to you on WhatsApp.</p>
         </div>
         <ul class="svc-grid">
           <li class="svc reveal">
@@ -327,7 +251,7 @@
           </li>          <li class="svc reveal">
             <span class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="12" rx="2"/><path d="m17 10 4-2.5v9L17 14"/><path d="M7 12h6"/></svg></span>
             <h3>Cinematic Video</h3>
-            <p>4K Ultra HD films, as stated on the studio’s flyer.</p>
+            <p>4K Ultra HD films of your wedding and events.</p>
             <span class="quote">Custom quote on request</span>
           </li>          <li class="svc reveal">
             <span class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v3"/><circle cx="12" cy="17.5" r="1.5"/><path d="M8 8h8M6 5.5 8 8 6 10.5M18 5.5 16 8l2 2.5"/><path d="M9.5 8 7 13h10l-2.5-5"/></svg></span>
@@ -357,7 +281,7 @@
           </li>          <li class="svc reveal">
             <span class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="9" rx="1.2"/><path d="M5 10.5h3M15.5 9.5h3.2L21 12v5.5h-5.5z"/><circle cx="8" cy="19" r="1.6"/><path d="M17.2 15.2v2"/></svg></span>
             <h3>VCR to Pendrive</h3>
-            <p>Transfer older VCR tapes to a pendrive, as listed on the flyer.</p>
+            <p>Transfer your older VCR tapes to a pendrive.</p>
             <span class="quote">Custom quote on request</span>
           </li>          <li class="svc reveal">
             <span class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M8 20h8M12 17v3"/><path d="M2.5 8.5h19M8.8 4v13M15.2 4v13"/></svg></span>
@@ -400,13 +324,13 @@
             <ol class="steps">
               <li><strong>Tell us the event</strong> Choose the type, date and the services you are considering.</li>
               <li><strong>Get a request slip</strong> We give you an APS reference. It is an enquiry only, pending studio confirmation.</li>
-              <li><strong>Chat on WhatsApp</strong> The form opens a prefilled message to +91 99083 98920. You can also use +91 95025 22441 — both numbers are listed with WhatsApp on the visiting card.</li>
+              <li><strong>Chat on WhatsApp</strong> The form opens a prefilled message to +91 99083 98920. You can also use +91 95025 22441 on WhatsApp.</li>
             </ol>
             <h3>Studio hours</h3>
             <table class="hours">
               <tr><th>Monday – Sunday</th><td>10:00 AM – 9:00 PM</td></tr>
             </table>
-            <p class="fine">Hours as listed on Google Maps for Amrutha Digital Studio, December 2026. Please confirm festival-day hours with the studio.</p>
+            <p class="fine">Please confirm festival-day hours with the studio.</p>
             <h3>Call or message</h3>
             <p><a class="text-link" href="tel:+919908398920">+91 99083 98920</a><br>
             <a class="text-link" href="tel:+919502522441">+91 95025 22441</a></p>
@@ -437,25 +361,25 @@
                   <span class="date-pretty" id="datePretty"></span>
                 </label>
                 <label class="field field-span">
-                  Venue / city <span class="opt">(optional)</span>
+                  <span class="lbl">Venue / city <span class="opt">(optional)</span></span>
                   <input id="venueInput" name="venue" type="text" maxlength="120" placeholder="Hall or city">
                 </label>
-                <fieldset class="field field-span" style="border:0;padding:0;margin:0">
+                <fieldset class="field-span svc-pick">
                   <legend>Preferred services <span class="opt">(optional)</span></legend>
-                  <div class="check-grid">
-                  <label><input type="checkbox" name="svc" value="Wedding Photography"> Wedding Photography</label>
-                  <label><input type="checkbox" name="svc" value="Pre-Wedding Song Shoot"> Pre-Wedding Song Shoot</label>
-                  <label><input type="checkbox" name="svc" value="Cinematic Video"> Cinematic Video</label>
-                  <label><input type="checkbox" name="svc" value="Drone Shots"> Drone Shots</label>
-                  <label><input type="checkbox" name="svc" value="Sangeeth Events"> Sangeeth Events</label>
-                  <label><input type="checkbox" name="svc" value="Album Designing"> Album Designing</label>
-                  <label><input type="checkbox" name="svc" value="Live Streaming"> Live Streaming</label>
-                  <label><input type="checkbox" name="svc" value="Photo Frames"> Photo Frames</label>
-                  <label><input type="checkbox" name="svc" value="VCR to Pendrive"> VCR to Pendrive</label>
-                  <label><input type="checkbox" name="svc" value="LED Video Wall Display"> LED Video Wall Display</label>
-                  <label><input type="checkbox" name="svc" value="Birthday Photography & Videography"> Birthday Photography &amp; Videography</label>
-                  <label><input type="checkbox" name="svc" value="Cradle Ceremony Photography & Videography"> Cradle Ceremony Photography &amp; Videography</label>
-                  <label><input type="checkbox" name="svc" value="Baby Shower Photography & Videography"> Baby Shower Photography &amp; Videography</label>
+                  <div class="chips">
+                    <label class="chip"><input type="checkbox" name="svc" value="Wedding Photography"><span>Wedding Photography</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Pre-Wedding Song Shoot"><span>Pre-Wedding Song Shoot</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Cinematic Video"><span>Cinematic Video</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Drone Shots"><span>Drone Shots</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Sangeeth Events"><span>Sangeeth Events</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Album Designing"><span>Album Designing</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Live Streaming"><span>Live Streaming</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Photo Frames"><span>Photo Frames</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="VCR to Pendrive"><span>VCR to Pendrive</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="LED Video Wall Display"><span>LED Video Wall Display</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Birthday Photography &amp; Videography"><span>Birthday Photo &amp; Video</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Cradle Ceremony Photography &amp; Videography"><span>Cradle Ceremony Photo &amp; Video</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Baby Shower Photography &amp; Videography"><span>Baby Shower Photo &amp; Video</span></label>
                   </div>
                 </fieldset>
                 <label class="field">
@@ -467,7 +391,7 @@
                   <input id="phoneInput" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="10-digit mobile">
                 </label>
                 <label class="field field-span">
-                  Notes <span class="opt">(optional)</span>
+                  <span class="lbl">Notes <span class="opt">(optional)</span></span>
                   <textarea id="notesInput" name="notes" maxlength="400" placeholder="Guest count, preferred style, or anything the studio should know"></textarea>
                 </label>
               </div>
@@ -557,10 +481,11 @@
             <li><a href="https://wa.me/919908398920?text=Namaste%20Amrutha%20Photo%20Studio%20%26%20Gifts%2C%20I%20would%20like%20to%20enquire%20about%20an%20event." target="_blank" rel="noopener">WhatsApp +91 99083 98920</a></li>
             <li><a href="https://wa.me/919502522441?text=Namaste%20Amrutha%20Photo%20Studio%20%26%20Gifts%2C%20I%20would%20like%20to%20enquire%20about%20an%20event." target="_blank" rel="noopener">WhatsApp +91 95025 22441</a></li>
             <li><a href="mailto:amruthacreations123@gmail.com">amruthacreations123@gmail.com</a></li>
-            <li>Instagram <a href="https://www.instagram.com/jannukarunakar1/" target="_blank" rel="noopener">@jannukarunakar1</a> &amp; <a href="https://www.instagram.com/sugunakarsuggu/" target="_blank" rel="noopener">@sugunakarsuggu</a></li>
+            <li><a href="https://www.instagram.com/jannukarunakar1/" target="_blank" rel="noopener">Instagram @jannukarunakar1</a></li>
+            <li><a href="https://www.instagram.com/sugunakarsuggu/" target="_blank" rel="noopener">Instagram @sugunakarsuggu</a></li>
             <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Amrutha+Digital+Studio,+Thirumala+Mall+Complex,+Opposite+Police+Head+Quarters,+Hanamkonda,+Telangana+506001" target="_blank" rel="noopener">Open in Google Maps</a></li>
           </ul>
-          <p class="fine">The public map listing is under the name <strong>Amrutha Digital Studio</strong>, 4.7★ from 23 reviews as of December 2026. Studio hours are 10:00 AM – 9:00 PM daily as listed on Google Maps.</p>
+          <p class="fine">Also listed on Google Maps as <strong>Amrutha Digital Studio</strong>, 4.7★ from 23 reviews (December 2026). Open 10:00 AM – 9:00 PM daily.</p>
         </div>
         <figure class="map-wrap reveal">
           <iframe
@@ -579,10 +504,13 @@
         <p class="foot-brand">Amrutha</p>
         <p class="foot-sub">Photo Studio &amp; Gifts</p>
         <p class="muted">Jannu Karunakar &amp; Sugunakar’s<br>1st Floor, Thirumala Mall Complex, opp. Police Head Quarters, Hanamkonda, Telangana 506001</p>
-        <p class="muted"><a href="tel:+919908398920">+91 99083 98920</a> · <a href="tel:+919502522441">+91 95025 22441</a><br>
-        <a href="mailto:amruthacreations123@gmail.com">amruthacreations123@gmail.com</a><br>
-        Instagram <a href="https://www.instagram.com/jannukarunakar1/" target="_blank" rel="noopener">@jannukarunakar1</a> &amp; <a href="https://www.instagram.com/sugunakarsuggu/" target="_blank" rel="noopener">@sugunakarsuggu</a><br>
-        <a href="#pay">Pay with PhonePe</a></p>
+        <ul class="foot-links">
+          <li><a href="tel:+919908398920">+91 99083 98920</a> · <a href="tel:+919502522441">+91 95025 22441</a></li>
+          <li><a href="mailto:amruthacreations123@gmail.com">amruthacreations123@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/jannukarunakar1/" target="_blank" rel="noopener">Instagram @jannukarunakar1</a></li>
+          <li><a href="https://www.instagram.com/sugunakarsuggu/" target="_blank" rel="noopener">Instagram @sugunakarsuggu</a></li>
+          <li><a href="#pay">Pay with PhonePe</a></li>
+        </ul>
       </div>
       <div class="credits">
         <p>Some images are representative stock photos from Pexels.</p>

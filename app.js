@@ -17,33 +17,60 @@
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
+    function closeNav() {
+      nav.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-label", "Open menu");
+    }
     nav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") {
-        nav.classList.remove("open");
-        btn.setAttribute("aria-expanded", "false");
-        btn.setAttribute("aria-label", "Open menu");
-      }
+      if (e.target.tagName === "A") closeNav();
+    });
+    document.addEventListener("click", function (e) {
+      if (nav.classList.contains("open") && !nav.contains(e.target) && !btn.contains(e.target)) closeNav();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) { closeNav(); btn.focus(); }
     });
   }
 
-  /* Gallery filters */
+  /* Gallery filters + "view more" on small screens */
   var filters = document.getElementById("filters");
   var items = Array.prototype.slice.call(document.querySelectorAll(".g-item"));
+  var moreBtn = document.getElementById("galleryMore");
+  var smallMq = window.matchMedia("(max-width: 640px)");
+  var GALLERY_LIMIT = 10;
+  var activeCat = "all";
+  var expanded = false;
+  function applyGallery() {
+    var shown = 0;
+    items.forEach(function (it) {
+      var cats = (it.getAttribute("data-cat") || "").split(/\s+/);
+      var ok = activeCat === "all" || cats.indexOf(activeCat) !== -1;
+      it.classList.toggle("is-hidden", !ok);
+      var extra = false;
+      if (ok) {
+        shown += 1;
+        extra = smallMq.matches && !expanded && shown > GALLERY_LIMIT;
+      }
+      it.classList.toggle("is-more", extra);
+    });
+    if (moreBtn) moreBtn.hidden = !(smallMq.matches && !expanded && shown > GALLERY_LIMIT);
+  }
   if (filters) {
     filters.addEventListener("click", function (e) {
       var b = e.target.closest(".filter");
       if (!b) return;
-      var cat = b.getAttribute("data-filter");
+      activeCat = b.getAttribute("data-filter");
+      expanded = false;
       Array.prototype.forEach.call(filters.querySelectorAll(".filter"), function (el) {
         el.setAttribute("aria-selected", el === b ? "true" : "false");
       });
-      items.forEach(function (it) {
-        var cats = (it.getAttribute("data-cat") || "").split(/\s+/);
-        var show = cat === "all" || cats.indexOf(cat) !== -1;
-        it.classList.toggle("is-hidden", !show);
-      });
+      applyGallery();
     });
   }
+  if (moreBtn) moreBtn.addEventListener("click", function () { expanded = true; applyGallery(); });
+  if (smallMq.addEventListener) smallMq.addEventListener("change", applyGallery);
+  applyGallery();
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
 
