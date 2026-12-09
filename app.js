@@ -282,4 +282,29 @@
   }
   if (document.readyState === "complete") initMotion();
   else window.addEventListener("load", initMotion);
+  /* PhonePe QR lightbox */
+  var qrDialog = document.getElementById("qrLightbox");
+  if (qrDialog && typeof qrDialog.showModal === "function") {
+    var qrImg = document.getElementById("qrLightboxImg");
+    var qrTitle = document.getElementById("qrLightboxTitle");
+    var qrClose = document.getElementById("qrLightboxClose");
+    var qrLast = null;
+    document.querySelectorAll(".qr-open").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var name = b.getAttribute("data-qr-name") || "";
+        qrImg.src = b.getAttribute("data-qr");
+        qrImg.alt = "PhonePe QR code for " + name + ", Amrutha Photo Studio & Gifts";
+        qrTitle.textContent = "PhonePe QR · " + name;
+        qrLast = b;
+        qrDialog.showModal();
+        document.documentElement.classList.add("qr-lb-open");
+      });
+    });
+    qrClose.addEventListener("click", function () { qrDialog.close(); });
+    qrDialog.addEventListener("click", function (e) { if (e.target === qrDialog || e.target.classList.contains("qr-lb-inner")) qrDialog.close(); });
+    qrDialog.addEventListener("close", function () {
+      document.documentElement.classList.remove("qr-lb-open");
+      if (qrLast) qrLast.focus({ preventScroll: true });
+    });
+  }
 })();
