@@ -1,5 +1,6 @@
-Image credits — all portfolio / hero photographs are stock images from Pexels (free licence).
-They are representative only and are not photographs taken by Amrutha Photo Studio & Gifts.
+The current hero, portfolio, and social preview use photos supplied in imgs.zip.
+
+The legacy stock assets listed below are from Pexels (free licence).
 
 Hero (desktop) and weddings
   Vibrant Indian wedding couple under a mandap — Gaurav Vishwakarma / Pexels
