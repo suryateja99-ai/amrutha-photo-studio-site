@@ -279,8 +279,7 @@ html.qr-lb-open{overflow:hidden}
   /* hero: portrait photo on top, copy below it */
   .hero{display:block;min-height:0;background:var(--espresso)}
   .hero-media{position:relative;inset:auto;height:min(112vw,500px)}
-  .hero-media picture{display:block;height:100%}
-  .hero-media img{object-position:center 28%}
+  .hero-media img{object-position:64% 35%}
   .hero-media::after{background:linear-gradient(180deg,rgba(20,9,13,.12) 0%,rgba(20,9,13,0) 38%,rgba(20,9,13,.7) 78%,var(--espresso) 100%)}
   .hero-copy{margin-top:-84px;padding:0 0 34px;max-width:none}
   .hero-badge{font-size:10px;letter-spacing:.13em;padding:6px 12px;margin-bottom:14px}
