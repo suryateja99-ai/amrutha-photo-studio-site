@@ -338,9 +338,9 @@ html.qr-lb-open{overflow:hidden}
   .chip{display:flex}
   .chip:last-child:nth-child(odd){grid-column:1/-1}
   .chip span{width:100%;min-height:48px;font-size:13.5px;padding:8px 10px;gap:8px}
-  .cta-row .btn,.slip .cta-row .btn{white-space:normal}
-  .slip .cta-row{flex-wrap:wrap}
-  .slip .cta-row .btn{flex:1 1 100%}
+  .cta-row .btn{white-space:normal}
+  .slip .cta-row,.recent-card .cta-row{flex-wrap:wrap}
+  .slip .cta-row .btn,.recent-card .cta-row .btn{flex:1 1 100%}
   /* pay */
   .qr-open{max-width:300px}
   /* visit */

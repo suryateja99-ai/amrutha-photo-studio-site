@@ -321,7 +321,7 @@
             <ol class="steps">
               <li><strong>Tell us the event</strong> Choose the type, date and the services you are considering.</li>
               <li><strong>Get a request slip</strong> We give you an APS reference. It is an enquiry only, pending studio confirmation.</li>
-              <li><strong>Chat on WhatsApp</strong> The form opens a prefilled message to +91 99083 98920. You can also use +91 95025 22441 on WhatsApp.</li>
+              <li><strong>Chat on WhatsApp</strong> Your request slip has a prefilled message for each studio number.</li>
             </ol>
             <h3>Studio hours</h3>
             <table class="hours">
@@ -343,6 +343,11 @@
                     <option>Wedding</option>
                     <option>Pre-Wedding</option>
                     <option>Sangeeth / Reception</option>
+                    <option>Saree Ceremony and Reception</option>
+                    <option>Engagements</option>
+                    <option>Shashtipoorthi</option>
+                    <option>College Events</option>
+                    <option>School Events</option>
                     <option>Birthday</option>
                     <option>Cradle Ceremony</option>
                     <option>Baby Shower</option>
@@ -377,6 +382,11 @@
                     <label class="chip"><input type="checkbox" name="svc" value="Birthday Photography &amp; Videography"><span>Birthday Photo &amp; Video</span></label>
                     <label class="chip"><input type="checkbox" name="svc" value="Cradle Ceremony Photography &amp; Videography"><span>Cradle Ceremony Photo &amp; Video</span></label>
                     <label class="chip"><input type="checkbox" name="svc" value="Baby Shower Photography &amp; Videography"><span>Baby Shower Photo &amp; Video</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Saree Ceremony and Reception"><span>Saree Ceremony and Reception</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Engagements"><span>Engagements</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="Shashtipoorthi"><span>Shashtipoorthi</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="College Events"><span>College Events</span></label>
+                    <label class="chip"><input type="checkbox" name="svc" value="School Events"><span>School Events</span></label>
                   </div>
                 </fieldset>
                 <label class="field">
@@ -393,19 +403,20 @@
                 </label>
               </div>
               <p class="form-error" id="formError" hidden></p>
-              <button class="btn btn-primary btn-block" type="submit">Send enquiry on WhatsApp</button>
-              <p class="field-hint">Opens WhatsApp to +91 99083 98920 with your details. No payment is taken through this form.</p>
+              <button class="btn btn-primary btn-block" type="submit">Prepare WhatsApp enquiry</button>
+              <p class="field-hint">Creates a request slip with WhatsApp links for both studio numbers.</p>
             </form>
 
             <div class="slip" id="confirmCard" hidden>
               <p class="slip-kicker">Enquiry pending studio confirmation</p>
-              <h3>Your request slip</h3>
+              <h3 id="slipTitle" tabindex="-1">Your request slip</h3>
               <p class="slip-ref">Reference <strong id="slipRef"></strong></p>
               <dl class="slip-dl" id="slipDl"></dl>
               <p class="slip-note">This is only an enquiry. Amrutha Photo Studio &amp; Gifts still needs to confirm the date, coverage and a quote. No booking is held and no payment has been taken.</p>
+              <p class="field-hint">To send your enquiry to both numbers, open each link and tap Send in WhatsApp.</p>
               <div class="cta-row">
                 <a class="btn btn-wa" id="slipWa" href="#" target="_blank" rel="noopener">WhatsApp +91 99083 98920</a>
-                <a class="btn btn-ghost ink" id="slipWa2" href="#" target="_blank" rel="noopener">Or +91 95025 22441</a>
+                <a class="btn btn-wa" id="slipWa2" href="#" target="_blank" rel="noopener">WhatsApp +91 95025 22441</a>
                 <button class="btn btn-ghost ink" type="button" id="copyBtn">Copy details</button>
                 <button class="text-btn" type="button" id="resetBtn">Send another enquiry</button>
               </div>
@@ -416,7 +427,8 @@
               <h3>Recent enquiry on this device</h3>
               <p class="recent-meta" id="recentMeta"></p>
               <div class="cta-row">
-                <a class="btn btn-sm btn-wa" id="recentWa" href="#" target="_blank" rel="noopener">Open WhatsApp again</a>
+                <a class="btn btn-sm btn-wa" id="recentWa" href="#" target="_blank" rel="noopener">WhatsApp +91 99083 98920</a>
+                <a class="btn btn-sm btn-wa" id="recentWa2" href="#" target="_blank" rel="noopener">WhatsApp +91 95025 22441</a>
                 <button class="btn btn-sm btn-ghost ink" type="button" id="recentCopy">Copy details</button>
               </div>
             </div>
