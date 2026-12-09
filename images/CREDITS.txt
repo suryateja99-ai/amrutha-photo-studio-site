@@ -1,6 +1,6 @@
-The current hero, portfolio, and social preview use photos supplied in imgs.zip.
+The Family Portraits, Stage Events, and Celebrations galleries use photos supplied in imgs.zip.
 
-The legacy stock assets listed below are from Pexels (free licence).
+The original hero and portfolio photos listed below are from Pexels (free licence).
 
 Hero (desktop) and weddings
   Vibrant Indian wedding couple under a mandap — Gaurav Vishwakarma / Pexels

@@ -203,6 +203,7 @@ h1.brand-hero{font-family:var(--display);font-weight:700;font-style:italic;font-
 .foot-links{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:#B7A394}
 .footer a{color:var(--gold-2);text-decoration:none}
 .footer a:hover{text-decoration:underline}
+.credits p{font-size:13px;color:#B7A394;margin-bottom:8px}
 .foot-bottom{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:16px}
 .foot-bottom a{color:#fff;font-weight:600;text-decoration:none}
 .foot-bottom a:hover{text-decoration:underline}
@@ -314,8 +315,7 @@ html.qr-lb-open{overflow:hidden}
   .eyebrow{font-size:11.5px}
   #portfolio,#services,#book,#pay,#flyer,#visit{scroll-margin-top:76px}
   /* portfolio */
-  .filters{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:0 -16px 18px;padding:2px 16px 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-  .filters::-webkit-scrollbar{display:none}
+  .filters{margin-bottom:18px}
   .filter{flex:none;min-height:44px;padding:0 16px;font-size:14px}
   .gallery{column-gap:8px}
   .g-item{margin-bottom:8px;border-radius:12px}
