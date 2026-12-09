@@ -319,9 +319,11 @@
     document.querySelectorAll(".qr-open").forEach(function (b) {
       b.addEventListener("click", function () {
         var name = b.getAttribute("data-qr-name") || "";
+        var kind = b.getAttribute("data-lb-kind") || "PhonePe QR";
         qrImg.src = b.getAttribute("data-qr");
-        qrImg.alt = "PhonePe QR code for " + name + ", Amrutha Photo Studio & Gifts";
-        qrTitle.textContent = "PhonePe QR · " + name;
+        qrImg.alt = b.getAttribute("data-lb-alt") || ("PhonePe QR code for " + name + ", Amrutha Photo Studio & Gifts");
+        qrTitle.textContent = kind + (name ? " · " + name : "");
+        qrDialog.classList.toggle("is-poster", kind === "Studio flyer");
         qrLast = b;
         qrDialog.showModal();
         document.documentElement.classList.add("qr-lb-open");
