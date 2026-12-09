@@ -203,7 +203,6 @@ h1.brand-hero{font-family:var(--display);font-weight:700;font-style:italic;font-
 .foot-links{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:#B7A394}
 .footer a{color:var(--gold-2);text-decoration:none}
 .footer a:hover{text-decoration:underline}
-.credits p{font-size:13px;color:#B7A394;margin-bottom:8px}
 .foot-bottom{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:16px}
 .foot-bottom a{color:#fff;font-weight:600;text-decoration:none}
 .foot-bottom a:hover{text-decoration:underline}
@@ -338,9 +337,9 @@ html.qr-lb-open{overflow:hidden}
   .chip{display:flex}
   .chip:last-child:nth-child(odd){grid-column:1/-1}
   .chip span{width:100%;min-height:48px;font-size:13.5px;padding:8px 10px;gap:8px}
-  .cta-row .btn,.slip .cta-row .btn{white-space:normal}
-  .slip .cta-row{flex-wrap:wrap}
-  .slip .cta-row .btn{flex:1 1 100%}
+  .cta-row .btn{white-space:normal}
+  .slip .cta-row,.recent-card .cta-row{flex-wrap:wrap}
+  .slip .cta-row .btn,.recent-card .cta-row .btn{flex:1 1 100%}
   /* pay */
   .qr-open{max-width:300px}
   /* visit */

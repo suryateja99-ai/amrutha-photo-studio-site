@@ -143,6 +143,7 @@
   var dateInput = document.getElementById("dateInput");
   var datePretty = document.getElementById("datePretty");
   var confirmCard = document.getElementById("confirmCard");
+  var slipTitle = document.getElementById("slipTitle");
   var slipRef = document.getElementById("slipRef");
   var slipDl = document.getElementById("slipDl");
   var slipWa = document.getElementById("slipWa");
@@ -153,6 +154,7 @@
   var recentCard = document.getElementById("recentCard");
   var recentMeta = document.getElementById("recentMeta");
   var recentWa = document.getElementById("recentWa");
+  var recentWa2 = document.getElementById("recentWa2");
   var recentCopy = document.getElementById("recentCopy");
 
   function updateDatePretty() {
@@ -192,6 +194,7 @@
     if (slipWa2) slipWa2.href = waHref(data, WA_SECOND);
     if (confirmCard) {
       confirmCard.hidden = false;
+      if (slipTitle) slipTitle.focus({ preventScroll: true });
       confirmCard.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
     }
   }
@@ -222,6 +225,7 @@
       if (recentCard) recentCard.hidden = false;
       if (recentMeta) recentMeta.textContent = data.ref + " · " + data.eventType + " · " + data.dateLabel;
       if (recentWa) recentWa.href = waHref(data, WA_PRIMARY);
+      if (recentWa2) recentWa2.href = waHref(data, WA_SECOND);
       if (recentCopy) {
         recentCopy.onclick = function () { copyText(detailsText(data), recentCopy); };
       }
@@ -260,7 +264,6 @@
       };
       saveRecent(data);
       fillSlip(data);
-      try { window.open(waHref(data, WA_PRIMARY), "_blank", "noopener"); } catch (err) {}
       loadRecent();
     });
   }
